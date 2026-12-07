@@ -11,16 +11,15 @@ const Cardapio = () => {
   const [busca, setBusca] = useState('')
   const [categoria, setCategoria] = useState('Todos')
 
-  // useEffect + fetch: carrega o cardápio uma única vez, quando o componente aparece
   useEffect(() => {
-    fetch('/cardapio.json')
-      .then((resposta) => {
-        if (!resposta.ok) throw new Error('Não foi possível carregar o cardápio.')
-        return resposta.json()
-      })
-      .then((dados) => setPratos(dados))
-      .catch((e) => setErro(e.message))
-      .finally(() => setCarregando(false))
+  fetch('https://fabiolaferreiramachado.github.io/fatto-a-mano-api/cardapio.json')
+    .then((resposta) => {
+      if (!resposta.ok) throw new Error('Não foi possível carregar o cardápio.')
+      return resposta.json()
+    })
+    .then((dados) => setPratos(dados))
+    .catch((e) => setErro(e.message))
+    .finally(() => setCarregando(false))
   }, [])
 
   // Lista de categorias montada a partir dos próprios dados
