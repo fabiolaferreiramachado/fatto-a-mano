@@ -1,5 +1,14 @@
-import casaIlustracao from '../assets/casa-ilustracao.svg'
-import folha from '../assets/folha.svg'
+
+const casaIlustracao = 'casa-ilustracao.svg'
+const folha = 'folha.svg'
+
+const urlCasa = casaIlustracao.startsWith('http')
+  ? casaIlustracao
+  : `https://fabiolaferreiramachado.github.io/fatto-a-mano-api/imagens/${casaIlustracao}`
+
+const urlFolha = folha.startsWith('http')
+  ? folha
+  : `https://fabiolaferreiramachado.github.io/fatto-a-mano-api/imagens/${folha}`
 
 const linhaDoTempo = [
   {
@@ -23,14 +32,21 @@ const Historia = () => {
   return (
     <section id="sobre" className="historia">
       <div className="historia-conteudo">
-        <p className="historia-eyebrow">Uma história de família, massa e tradição</p>
+        <p className="historia-eyebrow">
+          Uma história de família, massa e tradição
+        </p>
+
         <h2>Fatto a Mano não é apenas um restaurante</h2>
-        <p className="historia-destaque">é o resultado de gerações.</p>
+
+        <p className="historia-destaque">
+          é o resultado de gerações.
+        </p>
 
         <div className="historia-linha-do-tempo">
           {linhaDoTempo.map((item, index) => (
             <div className="historia-item" key={index}>
               <span className="historia-ano">{item.ano}</span>
+
               <div>
                 <h3>{item.nome}</h3>
                 <p>{item.texto}</p>
@@ -39,12 +55,22 @@ const Historia = () => {
           ))}
         </div>
 
-        <img src={folha} alt="" className="historia-folha" />
-        <p className="historia-assinatura">Da Itália para o Brasil, com o mesmo sabor de sempre.</p>
+        <img
+          src={urlFolha}
+          alt=""
+          className="historia-folha"
+        />
+
+        <p className="historia-assinatura">
+          Da Itália para o Brasil, com o mesmo sabor de sempre.
+        </p>
       </div>
 
       <div className="historia-imagem">
-        <img src={casaIlustracao} alt="Ilustração de uma casa de campo italiana entre ciprestes" />
+        <img
+          src={urlCasa}
+          alt="Ilustração de uma casa de campo italiana entre ciprestes"
+        />
       </div>
     </section>
   )
