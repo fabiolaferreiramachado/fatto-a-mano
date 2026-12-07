@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 400 260"
+   version="1.1"
+   id="svg8"
+   sodipodi:docname="casa-ilustracao.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs8" />
+  <sodipodi:namedview
+     id="namedview8"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.1038462"
+     inkscape:cx="200.07435"
+     inkscape:cy="130"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg8" />
+  <path
+     d="M0 214 Q100 190 200 208 T400 200 V260 H0 Z"
+     fill="#e8dcc4"
+     id="path1" />
+  <path
+     d="M90 220 L90 140 Q75 125 90 90 Q105 125 90 140 Z"
+     fill="#2c3b2a"
+     id="path2" />
+  <path
+     d="M115 220 L115 155 Q103 143 115 118 Q127 143 115 155 Z"
+     fill="#2c3b2a"
+     id="path3" />
+  <path
+     d="M280 220 L280 145 Q267 132 280 105 Q293 132 280 145 Z"
+     fill="#2c3b2a"
+     id="path4" />
+  <path
+     d="M305 220 L305 160 Q295 150 305 128 Q315 150 305 160 Z"
+     fill="#2c3b2a"
+     id="path5" />
+  <rect
+     x="150"
+     y="150"
+     width="100"
+     height="70"
+     fill="#2c3b2a"
+     id="rect5" />
+  <polygon
+     points="140,150 200,103 260,150"
+     fill="#2c3b2a"
+     id="polygon5" />
+  <rect
+     x="185"
+     y="176"
+     width="30"
+     height="44"
+     fill="#f2ead4"
+     id="rect6" />
+  <rect
+     x="160"
+     y="165"
+     width="20"
+     height="20"
+     fill="#f2ead4"
+     id="rect7" />
+  <rect
+     x="220"
+     y="165"
+     width="20"
+     height="20"
+     fill="#f2ead4"
+     id="rect8" />
+  <line
+     x1="20"
+     y1="220"
+     x2="380"
+     y2="220"
+     stroke="#2c3b2a"
+     stroke-width="2"
+     id="line8" />
+</svg>

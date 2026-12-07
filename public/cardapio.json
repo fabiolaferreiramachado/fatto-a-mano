@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nome": "Bruschetta al Pomodoro",
+    "descricao": "Pão rústico tostado, tomates frescos, manjericão e azeite extravirgem.",
+    "preco": 32,
+    "moeda": "BRL",
+    "categoria": "Entrada"
+  },
+  {
+    "id": 2,
+    "nome": "Tagliatelle al Pomodoro",
+    "descricao": "Massa fresca artesanal com molho de tomates e manjericão da horta.",
+    "preco": 54,
+    "moeda": "BRL",
+    "categoria": "Prato principal"
+  },
+  {
+    "id": 3,
+    "nome": "Fettuccine Nonna Maria",
+    "descricao": "Receita original da família com creme de leite, presunto e parmesão.",
+    "preco": 62,
+    "moeda": "BRL",
+    "categoria": "Prato principal"
+  },
+  {
+    "id": 4,
+    "nome": "Ravioli di Zucca",
+    "descricao": "Ravioli artesanal recheado com abóbora, manteiga e sálvia.",
+    "preco": 58,
+    "moeda": "BRL",
+    "categoria": "Prato principal"
+  },
+  {
+    "id": 5,
+    "nome": "Tiramisù della Casa",
+    "descricao": "Receita tradicional da nonna, com café e mascarpone.",
+    "preco": 28,
+    "moeda": "BRL",
+    "categoria": "Sobremesa"
+  },
+  {
+    "id": 6,
+    "nome": "Cannoli Siciliani",
+    "descricao": "Recheados com creme de ricota e raspas de limão.",
+    "preco": 26,
+    "moeda": "BRL",
+    "categoria": "Sobremesa"
+  }
+]
