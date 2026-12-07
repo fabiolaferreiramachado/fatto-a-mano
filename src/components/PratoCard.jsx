@@ -9,7 +9,7 @@ const PratoCard = ({ prato }) => {
 
     const urlImagem = prato.imagem.startsWith('http')
         ? prato.imagem
-        : `https://fabiolaferreiramachado.github.io/fatto-a-mano-api/imagens/${prato.imagem}`;
+         : `https://fabiolaferreiramachado.github.io/fatto-a-mano-api/${prato.imagem}`;
 
     return (
         <article className="prato-item">
